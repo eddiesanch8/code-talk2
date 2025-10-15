@@ -12,10 +12,9 @@
 
 body {
   font-family: Arial, sans-serif;
-  background: #a5d4f2;
+  background: #f8ea7c;
   padding: 2rem;
   font-family: "Open Sans", sans-serif;
-  font-optical-sizing: auto;
   font-weight: 300;
   font-style: normal;
   font-variation-settings: "wdth" 100;
@@ -26,10 +25,8 @@ body {
   font-family: "Open Sans", sans-serif;
   font-optical-sizing: auto;
   font-weight: 500;
-  font-style: normal;
-  color: #3f4257;
-  text-shadow: #919191 -2px 2px 2px;
-
+  color: #0f2846;
+  text-shadow: #cccaca -2px 4px 7px;
   font-variation-settings: "wdth" 100;
 }
 .container {
@@ -42,7 +39,7 @@ body {
 .challenge-card {
   display: flex;
   flex-direction: column;
-  background: #afebd3a9;
+  background: #f4efef;
   padding: 1.5rem;
   border-radius: 20px;
   box-shadow: 5px 6px 13px 4px rgb(72 72 72 / 20%);
